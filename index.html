@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Undangan Acara The Wedding of Justin & Sisca</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- COVER / LANDING -->
+    <section id="cover" class="cover-section">
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <p class="cover-subtitle">Wedding Invitation</p>
+            <h1 class="cover-names">Justin & Sisca</h1>
+            <p class="cover-to">Kepada</p>
+            <p class="cover-guest" id="guestName">Bapak/Ibu/Saudara/i</p>
+            <button class="btn-open" id="btnOpen">Buka Undangan</button>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main id="mainContent" class="main-content hidden">
+
+        <!-- HOME -->
+        <section id="home" class="section section-home">
+            <div class="batik-corner corner-tl"></div>
+            <div class="batik-corner corner-tr"></div>
+            <div class="batik-corner corner-bl"></div>
+            <div class="batik-corner corner-br"></div>
+            <div class="home-bg-image">
+                <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=700&q=80" alt="Couple" class="home-couple-img">
+            </div>
+            <div class="home-overlay"></div>
+            <div class="home-content" data-aos="fade-up">
+                <div class="gunungan-ornament">
+                    <svg viewBox="0 0 120 180" xmlns="http://www.w3.org/2000/svg" class="gunungan-svg">
+                        <path d="M60,5 Q65,25 80,40 Q95,55 100,80 Q105,105 95,130 Q85,155 60,175 Q35,155 25,130 Q15,105 20,80 Q25,55 40,40 Q55,25 60,5Z" fill="none" stroke="white" stroke-width="1.5"/>
+                        <path d="M60,15 Q63,30 74,42 Q85,54 89,74 Q93,94 85,115 Q77,136 60,152 Q43,136 35,115 Q27,94 31,74 Q35,54 46,42 Q57,30 60,15Z" fill="none" stroke="white" stroke-width="1"/>
+                        <path d="M60,30 Q62,40 70,48 Q78,56 80,70 Q82,84 76,98 Q70,112 60,125 Q50,112 44,98 Q38,84 40,70 Q42,56 50,48 Q58,40 60,30Z" fill="none" stroke="white" stroke-width="0.8"/>
+                        <line x1="60" y1="5" x2="60" y2="175" stroke="white" stroke-width="0.5"/>
+                        <line x1="20" y1="80" x2="100" y2="80" stroke="white" stroke-width="0.5"/>
+                        <circle cx="60" cy="80" r="8" fill="none" stroke="white" stroke-width="0.8"/>
+                        <circle cx="60" cy="80" r="3" fill="white"/>
+                        <path d="M60,172 L55,185 L60,180 L65,185 Z" fill="white"/>
+                    </svg>
+                </div>
+                <h2 class="home-subtitle">We Invited You To</h2>
+                <h3 class="home-subtitle2">The Wedding Of</h3>
+                <h1 class="home-names">Justin & Sisca</h1>
+                <div class="ornament-divider">
+                    <svg viewBox="0 0 200 20" class="divider-svg">
+                        <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#E8A317" stroke-width="1.5"/>
+                        <circle cx="100" cy="10" r="3" fill="#E8A317"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- PASANGAN PENGANTIN -->
+        <section id="couple" class="section section-couple">
+            <div class="section-inner" data-aos="fade-up">
+                <div class="gunungan-ornament small-gunungan">
+                    <svg viewBox="0 0 120 180" xmlns="http://www.w3.org/2000/svg" class="gunungan-svg gold">
+                        <path d="M60,5 Q65,25 80,40 Q95,55 100,80 Q105,105 95,130 Q85,155 60,175 Q35,155 25,130 Q15,105 20,80 Q25,55 40,40 Q55,25 60,5Z" fill="none" stroke="#E8A317" stroke-width="1.5"/>
+                        <path d="M60,15 Q63,30 74,42 Q85,54 89,74 Q93,94 85,115 Q77,136 60,152 Q43,136 35,115 Q27,94 31,74 Q35,54 46,42 Q57,30 60,15Z" fill="none" stroke="#E8A317" stroke-width="1"/>
+                        <circle cx="60" cy="80" r="8" fill="none" stroke="#E8A317" stroke-width="0.8"/>
+                        <circle cx="60" cy="80" r="3" fill="#E8A317"/>
+                        <path d="M60,172 L55,185 L60,180 L65,185 Z" fill="#E8A317"/>
+                    </svg>
+                </div>
+                <h2 class="section-title script-font">Pasangan Pengantin</h2>
+                <p class="couple-text">
+                    Atas Rahmat Tuhan Yang Maha Esa, kami bermaksud mengundang Anda di acara Kami.
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami sekeluarga,
+                    apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu pada
+                </p>
+                <div class="couple-photo-frame" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=500&q=80" alt="Couple Photo" class="couple-main-photo">
+                </div>
+            </div>
+
+            <!-- GROOM -->
+            <div class="profile-card" data-aos="fade-right">
+                <div class="profile-photo-frame">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Groom" class="profile-photo">
+                </div>
+                <h3 class="profile-name script-font">Justin</h3>
+                <div class="profile-divider"></div>
+                <p class="profile-info">Putra dari Pasangan</p>
+                <p class="profile-parents">Ayah Justin &</p>
+                <p class="profile-parents">Ibu Justin</p>
+                <p class="profile-address">Beralamat di Jakarta</p>
+                <a href="https://instagram.com/Jessnolimit" target="_blank" class="profile-ig">
+                    <i class="fab fa-instagram"></i> Jessnolimit
+                </a>
+            </div>
+
+            <div class="ampersand-divider" data-aos="fade-up">
+                <span class="ampersand script-font">&</span>
+            </div>
+
+            <!-- BRIDE -->
+            <div class="profile-card" data-aos="fade-left">
+                <div class="profile-photo-frame">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80" alt="Bride" class="profile-photo">
+                </div>
+                <h3 class="profile-name script-font">Sisca Chol</h3>
+                <div class="profile-divider"></div>
+                <p class="profile-info">Putri dari Pasangan</p>
+                <p class="profile-parents">Ayah Sisca &</p>
+                <p class="profile-parents">Ibu Sisca</p>
+                <p class="profile-address">Beralamat di Jakarta</p>
+                <a href="https://instagram.com/Siscachol" target="_blank" class="profile-ig">
+                    <i class="fab fa-instagram"></i> Siscachol
+                </a>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section id="countdown" class="section section-countdown">
+            <div class="countdown-bg">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Background" class="countdown-bg-img">
+                <div class="countdown-overlay"></div>
+            </div>
+            <div class="countdown-content" data-aos="fade-up">
+                <h3 class="countdown-label">Hitung Mundur</h3>
+                <h2 class="countdown-title script-font">Menuju Acara</h2>
+                <div class="countdown-timer" id="countdownTimer">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="cdDays">0</span>
+                        <span class="countdown-text">DAY</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="cdHours">0</span>
+                        <span class="countdown-text">HOUR</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="cdMinutes">0</span>
+                        <span class="countdown-text">MINUTE</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="cdSeconds">0</span>
+                        <span class="countdown-text">SECOND</span>
+                    </div>
+                </div>
+            </div>
+            <div class="quran-verse" data-aos="fade-up">
+                <p class="verse-arabic" dir="rtl">
+                    وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ
+                </p>
+                <p class="verse-translation">
+                    Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.
+                </p>
+                <p class="verse-ref">- Ar-Rum : Ayat 21 -</p>
+            </div>
+        </section>
+
+        <!-- WAKTU & TEMPAT ACARA -->
+        <section id="event" class="section section-event">
+            <div class="section-inner">
+                <div class="gunungan-ornament small-gunungan" data-aos="fade-down">
+                    <svg viewBox="0 0 120 180" xmlns="http://www.w3.org/2000/svg" class="gunungan-svg gold">
+                        <path d="M60,5 Q65,25 80,40 Q95,55 100,80 Q105,105 95,130 Q85,155 60,175 Q35,155 25,130 Q15,105 20,80 Q25,55 40,40 Q55,25 60,5Z" fill="none" stroke="#E8A317" stroke-width="1.5"/>
+                        <path d="M60,15 Q63,30 74,42 Q85,54 89,74 Q93,94 85,115 Q77,136 60,152 Q43,136 35,115 Q27,94 31,74 Q35,54 46,42 Q57,30 60,15Z" fill="none" stroke="#E8A317" stroke-width="1"/>
+                        <circle cx="60" cy="80" r="8" fill="none" stroke="#E8A317" stroke-width="0.8"/>
+                        <circle cx="60" cy="80" r="3" fill="#E8A317"/>
+                        <path d="M60,172 L55,185 L60,180 L65,185 Z" fill="#E8A317"/>
+                    </svg>
+                </div>
+                <h3 class="event-subtitle" data-aos="fade-up">Waktu & Tempat</h3>
+                <h2 class="section-title script-font" data-aos="fade-up">Acara</h2>
+                <p class="save-the-date script-font" data-aos="fade-up">Save The Date</p>
+
+                <!-- Event Card: Akad -->
+                <div class="event-card" data-aos="fade-up">
+                    <h3 class="event-card-title script-font">Akad Pernikahan</h3>
+                    <p class="event-month">Februari</p>
+                    <div class="event-date-row">
+                        <span class="event-day-name">Rabu</span>
+                        <span class="event-date-divider"></span>
+                        <span class="event-date-num">18</span>
+                        <span class="event-date-divider"></span>
+                        <span class="event-year">2026</span>
+                    </div>
+                    <p class="event-time">Pukul 02:39 WIB - 08:00 WIB</p>
+                    <p class="event-location">Jalan gunung batur, no 78, Denpasar, Bali</p>
+                    <a href="https://maps.google.com/?q=-8.8104,115.1676" target="_blank" class="btn-maps">
+                        <i class="fas fa-map-marker-alt"></i> Maps Lokasi Acara
+                    </a>
+                </div>
+
+                <!-- Event Card: Resepsi / Makan Malam -->
+                <div class="event-card" data-aos="fade-up">
+                    <h3 class="event-card-title script-font">Makan Malam</h3>
+                    <p class="event-month">Mei</p>
+                    <div class="event-date-row">
+                        <span class="event-day-name">Kamis</span>
+                        <span class="event-date-divider"></span>
+                        <span class="event-date-num">15</span>
+                        <span class="event-date-divider"></span>
+                        <span class="event-year">2025</span>
+                    </div>
+                    <p class="event-time">Pukul 21:00 WIB Sampai Larut</p>
+                    <p class="event-location">Restoran Makan Padang</p>
+                    <a href="https://maps.google.com/?q=-8.8104,115.1676" target="_blank" class="btn-maps">
+                        <i class="fas fa-map-marker-alt"></i> Maps Lokasi Acara
+                    </a>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="maps-embed" data-aos="fade-up">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3942.5!2d115.1676!3d-8.8104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd25a5e3a4b5b3d%3A0x143042694f3a3c4e!2sTaman%20Budaya%20Garuda%20Wisnu%20Kencana!5e0!3m2!1sid!2sid!4v1" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR STORY -->
+        <section id="story" class="section section-story">
+            <div class="section-inner">
+                <h3 class="story-subtitle" data-aos="fade-up">Sebuah Kisah</h3>
+                <h2 class="section-title script-font" data-aos="fade-up">Our Story</h2>
+
+                <div class="story-card" data-aos="fade-up">
+                    <div class="story-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=500&q=80" alt="Story 1" class="story-img">
+                    </div>
+                    <h4 class="story-card-title">Pertemuan Di Kereta Api</h4>
+                    <p class="story-card-text">
+                        Pertemuan tak terduga di sebuah kereta api membawa Aria dan Ryan dalam sebuah cerita cinta perjalanan yang tak terlupakan. Aria adalah seorang gadis yang bekerja sebagai penulis buku anak-anak, sedangkan Ryan adalah seorang pengusaha muda yang sedang dalam perjalanan bisnis ke kota lain.
+                    </p>
+                </div>
+
+                <div class="story-card" data-aos="fade-up">
+                    <div class="story-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=500&q=80" alt="Story 2" class="story-img">
+                    </div>
+                    <h4 class="story-card-title">Lanjut Ke Pelaminan</h4>
+                    <p class="story-card-text">
+                        Setelah itu, Ryan dan Aria terus berhubungan dan memulai sebuah hubungan yang manis. Mereka mengunjungi tempat-tempat yang indah dan menikmati setiap momen bersama. Perjalanan pertemuan di kereta api telah membawa mereka pada sebuah cerita cinta perjalanan yang tak terlupakan.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUSUNAN ACARA -->
+        <section id="schedule" class="section section-schedule">
+            <div class="section-inner">
+                <h2 class="section-title script-font" data-aos="fade-up">Susunan Acara</h2>
+                <div class="timeline" data-aos="fade-up">
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>Persiapan dan Kedatangan Tamu</h4>
+                            <p class="timeline-desc">Pengantin dan keluarga bersiap-siap</p>
+                        </div>
+                        <div class="timeline-time">08 WIB</div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-time">
+                            <span>10 WIB</span>
+                            <i class="fas fa-ring timeline-icon"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>Akad Nikah</h4>
+                            <p class="timeline-desc">Pembukaan oleh MC, Pembacaan Ayat Suci Al-Qur'an, Khutbah Nikah oleh penghulu atau tokoh agama, Ijab Kabul, Doa,</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>Resepsi Pernikahan</h4>
+                            <p class="timeline-desc">Sambutan dari keluarga kedua mempelai, Hiburan (musik, tarian tradisional, atau penampilan lainnya)</p>
+                        </div>
+                        <div class="timeline-time">
+                            <i class="fas fa-utensils timeline-icon"></i>
+                            <span>11 WIB</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-time">
+                            <span>14.00 WIB Sampai Acara Selesai</span>
+                            <i class="fas fa-bullhorn timeline-icon"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4>Acara Puncak Kami</h4>
+                            <p class="timeline-desc">Hiburan dan makan siang</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="section section-gallery">
+            <div class="section-inner">
+                <h2 class="section-title script-font" data-aos="fade-up">Our Gallery</h2>
+                <div class="gallery-video" data-aos="fade-up">
+                    <iframe width="100%" height="250" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="gallery-grid" data-aos="fade-up">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&q=80" alt="Gallery 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=400&q=80" alt="Gallery 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=400&q=80" alt="Gallery 3">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=400&q=80" alt="Gallery 4">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=400&q=80" alt="Gallery 5">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=400&q=80" alt="Gallery 6">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GIFT / BANK -->
+        <section id="gift" class="section section-gift">
+            <div class="section-inner">
+                <h2 class="section-title script-font" data-aos="fade-up">Hadiah</h2>
+                <p class="gift-text" data-aos="fade-up">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika Anda ingin memberikan tanda kasih, kami menyediakan amplop digital di bawah ini.</p>
+
+                <div class="bank-card" data-aos="fade-up">
+                    <div class="bank-card-inner">
+                        <div class="bank-chip"></div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bank_Central_Asia.svg/200px-Bank_Central_Asia.svg.png" alt="BCA" class="bank-logo">
+                        <p class="bank-number">12345678</p>
+                        <p class="bank-name">Sisca Kohl</p>
+                        <button class="btn-copy" onclick="copyToClipboard('12345678')">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bank-card" data-aos="fade-up">
+                    <div class="bank-card-inner">
+                        <div class="bank-chip"></div>
+                        <img src="https://upload.wikimedia.org/wikipedia/id/thumb/d/d2/Logo_Bank_Sinarmas.svg/200px-Logo_Bank_Sinarmas.svg.png" alt="Sinarmas" class="bank-logo">
+                        <p class="bank-number">0982309823</p>
+                        <p class="bank-name">Tobias Justin</p>
+                        <button class="btn-copy" onclick="copyToClipboard('0982309823')">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bank-card" data-aos="fade-up">
+                    <div class="bank-card-inner">
+                        <div class="bank-chip"></div>
+                        <p class="bank-label">Nomor Rekening</p>
+                        <p class="bank-number">99787238</p>
+                        <p class="bank-name">Papanya Sisca</p>
+                        <button class="btn-copy" onclick="copyToClipboard('99787238')">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bank-card" data-aos="fade-up">
+                    <div class="bank-card-inner">
+                        <div class="bank-chip"></div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/BANK_BRI_logo.svg/200px-BANK_BRI_logo.svg.png" alt="BRI" class="bank-logo">
+                        <p class="bank-number">123456789123</p>
+                        <p class="bank-name">Van</p>
+                        <button class="btn-copy" onclick="copyToClipboard('123456789123')">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP / KEHADIRAN -->
+        <section id="rsvp" class="section section-rsvp">
+            <div class="section-inner">
+                <h2 class="section-title script-font" data-aos="fade-up">Kehadiran</h2>
+                <form id="rsvpForm" class="rsvp-form" data-aos="fade-up">
+                    <label class="form-label">Nama</label>
+                    <input type="text" id="rsvpName" class="form-input" placeholder="" required>
+
+                    <label class="form-label">Ucapan</label>
+                    <textarea id="rsvpMessage" class="form-textarea" rows="4" placeholder=""></textarea>
+
+                    <label class="form-label">Kehadiran</label>
+                    <select id="rsvpAttendance" class="form-select">
+                        <option value="">Option</option>
+                        <option value="hadir">Hadir</option>
+                        <option value="tidak">Tidak Hadir</option>
+                        <option value="ragu">Masih Ragu</option>
+                    </select>
+
+                    <label class="form-label">Dateng Sama Siapa?</label>
+                    <input type="text" id="rsvpCompanion" class="form-input" placeholder="">
+
+                    <label class="form-label">Menu Makan Malam</label>
+                    <select id="rsvpMenu" class="form-select">
+                        <option value="">Option</option>
+                        <option value="ayam">Ayam</option>
+                        <option value="ikan">Ikan</option>
+                        <option value="vegetarian">Vegetarian</option>
+                    </select>
+
+                    <button type="submit" class="btn-submit">Kirim</button>
+                </form>
+                <div id="rsvpCount" class="rsvp-count">
+                    <span class="rsvp-dot"></span> <span id="totalUcapan">80</span> Total Ucapan
+                </div>
+                <div id="rsvpMessages" class="rsvp-messages"></div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <section class="section section-footer">
+            <div class="footer-content" data-aos="fade-up">
+                <p class="footer-text">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Sahabat/Sdr/i berkenan hadir pada acara ini. Atas perhatiannya Terima kasih</p>
+                <h2 class="footer-names script-font">Justin & Sisca</h2>
+                <div class="ornament-divider">
+                    <svg viewBox="0 0 200 20" class="divider-svg">
+                        <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#E8A317" stroke-width="1.5"/>
+                        <circle cx="100" cy="10" r="3" fill="#E8A317"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav id="bottomNav" class="bottom-nav hidden">
+        <a href="#home" class="nav-item active" data-section="home">
+            <i class="fas fa-home"></i>
+        </a>
+        <a href="#couple" class="nav-item" data-section="couple">
+            <i class="fas fa-user-friends"></i>
+        </a>
+        <a href="#gallery" class="nav-item" data-section="gallery">
+            <i class="fas fa-images"></i>
+        </a>
+        <a href="#event" class="nav-item" data-section="event">
+            <i class="fas fa-map-marker-alt"></i>
+        </a>
+        <a href="#rsvp" class="nav-item" data-section="rsvp">
+            <i class="fas fa-qrcode"></i>
+        </a>
+        <a href="#gift" class="nav-item" data-section="gift">
+            <i class="fas fa-tag"></i>
+        </a>
+        <a href="#" class="nav-item" id="musicToggle">
+            <i class="fas fa-music"></i>
+        </a>
+    </nav>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop>
+        <source src="assets/audio/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Nomor rekening berhasil disalin!</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
