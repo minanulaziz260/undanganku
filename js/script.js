@@ -36,11 +36,11 @@ document.getElementById('btnOpen').addEventListener('click', function () {
         }
 
         AOS.refresh();
-    }, 800);
+    }, 1000);
 
     setTimeout(function () {
         cover.style.display = 'none';
-    }, 1800);
+    }, 2200);
 });
 
 // ===== COUNTDOWN TIMER =====
