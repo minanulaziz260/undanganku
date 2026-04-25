@@ -20,15 +20,14 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // ===== OPEN INVITATION =====
 document.getElementById('btnOpen').addEventListener('click', function () {
-    const cover = document.getElementById('cover');
-    const mainContent = document.getElementById('mainContent');
-    const bottomNav = document.getElementById('bottomNav');
-    const bgMusic = document.getElementById('bgMusic');
+    var cover = document.getElementById('cover');
+    var mainContent = document.getElementById('mainContent');
+    var bottomNav = document.getElementById('bottomNav');
+    var bgMusic = document.getElementById('bgMusic');
 
     cover.classList.add('closing');
 
     setTimeout(function () {
-        cover.style.display = 'none';
         mainContent.classList.remove('hidden');
         bottomNav.classList.remove('hidden');
 
@@ -38,6 +37,10 @@ document.getElementById('btnOpen').addEventListener('click', function () {
 
         AOS.refresh();
     }, 800);
+
+    setTimeout(function () {
+        cover.style.display = 'none';
+    }, 1800);
 });
 
 // ===== COUNTDOWN TIMER =====
