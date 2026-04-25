@@ -147,7 +147,7 @@ body {
 
 .cover-content {
     position: relative;
-    z-index: 2;
+    z-index: 20;
     text-align: center;
     padding: 20px;
     animation: fadeInUp 1.5s ease;
